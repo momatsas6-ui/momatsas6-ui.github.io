@@ -2,9 +2,10 @@
 
 این پوشه شامل یک فروشگاه فارسی و واکنش‌گرا برای قصابی است.
 
-## اجرا
-فایل `index.html` را در مرورگر باز کنید. برای انتشار، مخزن `momatsas6-ui.github.io` از GitHub Pages استفاده می‌کند و مسیر سایت:
-`https://momatsas6-ui.github.io/meat-house/`
+## لینک نمایش آنلاین
+https://momatsas6-ui.github.io/meat-house/
+
+انتشار خودکار از طریق GitHub Actions در فایل `.github/workflows/deploy-meat-house.yml` تعریف شده است.
 
 ## امکانات نسخه فعلی
 - صفحه اصلی، دسته‌بندی، کارت محصول، درباره ما و تماس
